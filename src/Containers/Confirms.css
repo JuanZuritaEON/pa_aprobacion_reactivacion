@@ -1,0 +1,58 @@
+.confirmsContent {
+  display: flex;
+  flex-direction: column;
+  width: 55%;
+  margin: auto;
+}
+
+.pa_apr_form_Controls {
+  display: grid;
+  margin: 2rem auto;
+  width: 70%;
+}
+
+.pa_apr_form_Controls textarea {
+  all: unset;
+  resize: none;
+  padding: 0.25rem;
+  border-radius: 0.25rem;
+}
+.pa_apr_textarea:valid {
+  border: 1px solid var(--font-green-light);
+}
+.pa_apr_textarea:invalid {
+  border: 1px solid var(--font-red-normal);
+}
+
+.fileUploadSection {
+  margin: 0.75rem 0;
+  border: 1px solid var(--gray-font);
+  border-radius: 0.25rem;
+  padding: 1rem 0.5rem;
+  background-color: var(--white-color);
+  cursor: pointer;
+  color: var(--gray-font);
+}
+
+.buttonSection {
+  display: flex;
+  gap: 1rem;
+  margin: 1rem auto;
+}
+
+.textCentered {
+  text-align: center;
+}
+
+.logoStyle {
+  width: 25dvw;
+  margin: 1rem auto;
+}
+
+.filesLoaded {
+  border: 1px solid var(--font-green-light);
+}
+
+.loadConfirm {
+  color: var(--font-green-light);
+}

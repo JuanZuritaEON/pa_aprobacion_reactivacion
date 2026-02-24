@@ -1,0 +1,23 @@
+.reupload {
+  display: flex;
+  flex-direction: column;
+  width: fit-content;
+  margin: 4rem auto;
+  padding: 1.25rem 0.75rem;
+  box-shadow: 1px 1px 10px var(--baseColor);
+  border: 1px solid var(--gray-font);
+  border-radius: 0.5rem;
+  text-align: center;
+}
+
+.reupload ul {
+  width: 70%;
+  margin: 0.5rem auto;
+  text-align: justify;
+}
+
+.buttonSection {
+  display: flex;
+  gap: 1rem;
+  margin: 1rem auto;
+}

@@ -1,0 +1,63 @@
+.pa_apr_checkBox {
+  font-size: 1rem;
+  display: grid;
+  grid-template-columns: 1em auto;
+  gap: 0.5em;
+  cursor: pointer;
+  width: fit-content;
+}
+
+.pa_apr_checkBox + .pa_apr_checkBox {
+  margin-top: 1em;
+}
+
+.pa_apr_typeCheckBox {
+  -webkit-appearance: none;
+  appearance: none;
+  background-color: var(--white-color);
+  margin: 0;
+  font: inherit;
+  color: var(--gray-font);
+  width: 1.2em;
+  height: 1.2em;
+  border: 0.15em solid var(--gray-font);
+  border-radius: 1em;
+  transform: translateY(-0.075em);
+  display: grid;
+  place-content: center;
+  cursor: pointer;
+}
+
+.pa_apr_typeCheckBox input::before {
+  all: unset;
+  box-sizing: unset;
+}
+.pa_apr_typeCheckBox input[type=checkbox] {
+  all: unset;
+}
+
+.pa_apr_typeCheckBox::before {
+  content: "";
+  width: 0.25em;
+  height: 0.3em;
+  transform: scale(0);
+  transform-origin: center;
+  transition: 60ms transform ease-in-out;
+  box-shadow: inset 1em 1em var(--baseColor);
+  background-color: CanvasText;
+  border-radius: 2rem;
+}
+
+.pa_apr_typeCheckBox:checked::before {
+  transform: scale(2);
+  border: 0.15em solid var(--baseColor);
+}
+
+.pa_apr_typeCheckBox:checked {
+  transform: scale(1);
+  border: 0.15em solid var(--baseColor);
+}
+
+.pa_apr_typeCheckBox:focus {
+  border: 0.15em solid var(--baseColor);
+}
